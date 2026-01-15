@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-murph-main text-murph-text;
+  }
+}
+
+/* Custom Gradients */
+.gradient-text {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-murph-accent to-murph-secondary;
+}
+
+.gradient-bg {
+  @apply bg-gradient-to-r from-murph-accent/10 to-murph-secondary/10;
+}
